@@ -428,14 +428,14 @@
                         <rect x="0" y="0" width="920" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="347.57760593554184" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="347.57760593554184" y="0" width="146.19459976746967" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="493.77220570301154" y="0" width="141.49292701939805" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="635.2651327224096" y="0" width="104.07422283722889" height="8" fill="#00B4AB"/>
-                    <rect mask="url(#languages-bar)" x="739.3393555596384" y="0" width="61.87758160017128" height="8" fill="#f34b7d"/>
-                    <rect mask="url(#languages-bar)" x="801.2169371598097" y="0" width="45.36531039169364" height="8" fill="#e34c26"/>
-                    <rect mask="url(#languages-bar)" x="846.5822475515033" y="0" width="44.30968099069435" height="8" fill="#663399"/>
-                    <rect mask="url(#languages-bar)" x="890.8919285421978" y="0" width="29.108071457802268" height="8" fill="#b07219"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="346.80930230402004" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="346.80930230402004" y="0" width="145.87144361473682" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="492.6807459187569" y="0" width="141.18016368882888" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="633.8609096075858" y="0" width="103.8441717580219" height="8" fill="#00B4AB"/>
+                    <rect mask="url(#languages-bar)" x="737.7050813656077" y="0" width="63.77442005894453" height="8" fill="#f34b7d"/>
+                    <rect mask="url(#languages-bar)" x="801.4795014245523" y="0" width="45.26503254834629" height="8" fill="#e34c26"/>
+                    <rect mask="url(#languages-bar)" x="846.7445339728986" y="0" width="44.211736565520326" height="8" fill="#663399"/>
+                    <rect mask="url(#languages-bar)" x="890.956270538419" y="0" width="29.043729461581215" height="8" fill="#b07219"/>
                 </svg>
                 <div class="field center horizontal-wrap fill-width">
                     <div class="field center no-wrap language">
@@ -2584,7 +2584,7 @@
                                     </svg>
                                     <div class="name">
                                         <span>affaan-m/ECC</span>
-                                        <span>starred 4 days ago</span>
+                                        <span>starred 5 days ago</span>
                                     </div>
                                 </div>
                                 <div class="field description">The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.</div>
@@ -2624,7 +2624,7 @@
                                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                             <path fill-rule="evenodd" d="M7.177 3.073L9.573.677A.25.25 0 0110 .854v4.792a.25.25 0 01-.427.177L7.177 3.427a.25.25 0 010-.354zM3.75 2.5a.75.75 0 100 1.5.75.75 0 000-1.5zm-2.25.75a2.25 2.25 0 113 2.122v5.256a2.251 2.251 0 11-1.5 0V5.372A2.25 2.25 0 011.5 3.25zM11 2.5h-1V4h1a1 1 0 011 1v5.628a2.251 2.251 0 101.5 0V5A2.5 2.5 0 0011 2.5zm1 10.25a.75.75 0 111.5 0 .75.75 0 01-1.5 0zM3.75 12a.75.75 0 100 1.5.75.75 0 000-1.5z"/>
                                         </svg>
-                                        3.02k
+                                        3.04k
                                     </div>
                                 </div>
                             </section>
@@ -3010,7 +3010,7 @@
             </section>
             <footer>
                 <span>These metrics include private contributions</span>
-                <span>Last updated 20 Dec 2026, 11:29:29 (timezone Asia/Calcutta) with lowlighter/metrics@3.34.0-beta</span>
+                <span>Last updated 20 Dec 2026, 17:28:37 (timezone Asia/Calcutta) with lowlighter/metrics@3.34.0-beta</span>
             </footer>
         </div>
         <div xmlns="http://www.w3.org/1999/xhtml" id="metrics-end"></div>
