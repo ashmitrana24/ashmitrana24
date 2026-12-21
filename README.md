@@ -1,15 +1,11 @@
-<h1 align="center">Hey Everyone! 👋, I'm Ashmit Rana</h1>
-<h3 align="center">Competitive Programmer · Backend Engineer · Open Source Author · CSE '27</h3>
+<h1 align="center">Hi, I'm Ashmit Rana</h1>
+<h3 align="center">AI-First Backend Engineer · System Design</h3>
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=ashmitrana&label=Profile%20views&color=0e75b6&style=flat" alt="ashmitrana" /> </p>
 
-- 👷 <samp>Final-year B.Tech CSE student — targeting SDE-1 roles at product companies in 2026
-- ⚔️ <samp>Competitive Programmer — 1200+ problems | LeetCode 1609 | Codeforces 1241 | 75+ contests
-- 🛠️ <samp>Ex-SDE Intern @ Ardrabyte — built AML pipeline processing 10K+ events/sec with Redis, Stripe & Docker
-- 🚀 <samp>Open-Source npm Author — published nlsql: Natural Language → SQL via Groq Llama 3.3 + live schema introspection
-- 🌱 <samp>Currently mastering Spring Boot · Spring MVC · Spring Data JPA · Hibernate | Advanced System Design
-- 💬 <samp>Ask me about CP/DSA · Graph Algorithms · DP · Backend Systems · REST APIs · MLOps
-- 🤝 <samp>Open to collaborate on backend tools, CP utilities, or impactful open-source projects
-- ⚡ <samp>Belief: Every engineering problem is a constrained optimization problem in disguise
+- 👷 <samp>What I do — build AI-first backend applications powered by LLMs
+- ⚙️ <samp>How I do it — design for reliability first: verify outputs, handle failures and keep retries safe
+- 💪 <samp>What I'm good at — backend development, REST APIs, event-driven systems, concurrency and DSA
+- 🌱 <samp>What I'm learning — Spring Boot, Spring Data JPA, Hibernate and advanced system design
 - 📫 <samp>How to reach me: ashmit.rana2019@gmail.com
 
 <h3><b><samp>Connect with Me</samp></b></h3>
