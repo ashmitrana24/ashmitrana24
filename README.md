@@ -5,7 +5,7 @@
 - 👷 <samp>What I do — build AI-first backend applications powered by LLMs
 - ⚙️ <samp>How I do it — design for reliability first: verify outputs, handle failures and keep retries safe
 - 💪 <samp>What I'm good at — backend development, REST APIs, event-driven systems, concurrency and DSA
-- 🌱 <samp>What I'm learning — Spring Boot, Spring Data JPA, Hibernate and advanced system design
+- 🌱 <samp>What I'm learning — Spring Boot, Spring Data JPA, Hibernate and system design
 - 📫 <samp>How to reach me: ashmit.rana2019@gmail.com
 
 <h3><b><samp>Connect with Me</samp></b></h3>
