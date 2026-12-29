@@ -428,14 +428,14 @@
                         <rect x="0" y="0" width="920" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="345.97696142946535" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="345.97696142946535" y="0" width="205.18893475809975" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="551.1658961875651" y="0" width="143.49843082157602" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="694.6643270091411" y="0" width="68.92095847403854" height="8" fill="#f34b7d"/>
-                    <rect mask="url(#languages-bar)" x="763.5852854831796" y="0" width="50.188759047291434" height="8" fill="#00B4AB"/>
-                    <rect mask="url(#languages-bar)" x="813.7740445304711" y="0" width="45.180425957021264" height="8" fill="#663399"/>
-                    <rect mask="url(#languages-bar)" x="858.9544704874924" y="0" width="44.992663088362036" height="8" fill="#e34c26"/>
-                    <rect mask="url(#languages-bar)" x="903.9471335758544" y="0" width="16.052866424145645" height="8" fill="#b07219"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="345.4925625102082" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="345.4925625102082" y="0" width="206.51962770404376" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="552.012190214252" y="0" width="143.22329170793225" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="695.2354819221842" y="0" width="68.73982629780589" height="8" fill="#f34b7d"/>
+                    <rect mask="url(#languages-bar)" x="763.9753082199901" y="0" width="50.05685723759625" height="8" fill="#00B4AB"/>
+                    <rect mask="url(#languages-bar)" x="814.0321654575864" y="0" width="45.08273967641541" height="8" fill="#663399"/>
+                    <rect mask="url(#languages-bar)" x="859.1149051340018" y="0" width="44.87441721424572" height="8" fill="#e34c26"/>
+                    <rect mask="url(#languages-bar)" x="903.9893223482475" y="0" width="16.010677651752513" height="8" fill="#b07219"/>
                 </svg>
                 <div class="field center horizontal-wrap fill-width">
                     <div class="field center no-wrap language">
@@ -2559,7 +2559,7 @@
                                     </svg>
                                     <div class="name">
                                         <span>ashmitrana24/lc-bridge</span>
-                                        <span>starred 3 hours ago</span>
+                                        <span>starred 11 hours ago</span>
                                     </div>
                                 </div>
                                 <div class="field description">CPH for LeetCode: open problems in VS Code, run tests locally, submit from the editor</div>
@@ -2612,7 +2612,7 @@
                                     </svg>
                                     <div class="name">
                                         <span>ashmitrana24/Seki</span>
-                                        <span>starred 5 days ago</span>
+                                        <span>starred 6 days ago</span>
                                     </div>
                                 </div>
                                 <div class="field description">Agent action firewall: a policy-enforcing gateway between MCP agents and their tools. Risky calls wait for a human.</div>
@@ -2705,7 +2705,7 @@
                                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                             <path fill-rule="evenodd" d="M7.177 3.073L9.573.677A.25.25 0 0110 .854v4.792a.25.25 0 01-.427.177L7.177 3.427a.25.25 0 010-.354zM3.75 2.5a.75.75 0 100 1.5.75.75 0 000-1.5zm-2.25.75a2.25 2.25 0 113 2.122v5.256a2.251 2.251 0 11-1.5 0V5.372A2.25 2.25 0 011.5 3.25zM11 2.5h-1V4h1a1 1 0 011 1v5.628a2.251 2.251 0 101.5 0V5A2.5 2.5 0 0011 2.5zm1 10.25a.75.75 0 111.5 0 .75.75 0 01-1.5 0zM3.75 12a.75.75 0 100 1.5.75.75 0 000-1.5z"/>
                                         </svg>
-                                        3.21k
+                                        3.22k
                                     </div>
                                 </div>
                             </section>
@@ -3003,7 +3003,7 @@
             </section>
             <footer>
                 <span>These metrics include private contributions</span>
-                <span>Last updated 29 Dec 2026, 16:10:36 (timezone Asia/Calcutta) with lowlighter/metrics@3.34.0-beta</span>
+                <span>Last updated 30 Dec 2026, 00:10:37 (timezone Asia/Calcutta) with lowlighter/metrics@3.34.0-beta</span>
             </footer>
         </div>
         <div xmlns="http://www.w3.org/1999/xhtml" id="metrics-end"></div>
